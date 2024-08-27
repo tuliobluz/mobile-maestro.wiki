@@ -18,6 +18,12 @@ The end-to-end UI will be running following the below configuration according to
 
 - We will structure the framework according to [Maestro Best Practices Structuring](https://blog.mobile.dev/maestro-best-practices-structuring-your-test-suite-54ec390c5c82) 
 
+## When and where UI automation runs
+
+* The developer/qa will be able to set up at local computer to run and be able to debug any issue.
+* Ideally when all the CI set up is done the UI Automation should run for every branch version environment.
+* * You can follow up on how to set up the [Maestro on CI](https://cloud.mobile.dev/getting-started/integrate-into-ci)
+
 # API Automation
 As End-to-end tests are slower and more expensive, we should focus on the main functionalities of the app. In case it is not possible we need to find a way to be tested in previous layers(Unit test and Integration test).
 

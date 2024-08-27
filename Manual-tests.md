@@ -11,7 +11,7 @@ Any issues that are not related to those devices should be addressed to our issu
 
 ## Manual testing
 
-The stakeholders operate the app, simulating end-user behavior to identify defects or issues. The key objective is to ensure that all features function as intended and that the software meets the specified requirements. With Manual testing, we want to detect usability issues, ensure a good user experience, and validate scenarios that are difficult to automate. 
+The stakeholders use the app, simulating end-user behavior to identify defects or issues. The key objective is to ensure that all features function as intended and that the software meets the specified requirements. With Manual testing, we want to detect usability issues, ensure a good user experience, and validate scenarios that are difficult to automate. 
 
 The test cases below should be executed before any release to make sure all functionalities are working as expected.
 

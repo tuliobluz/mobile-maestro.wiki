@@ -1,10 +1,12 @@
 ## Test cases
 
+The priority: Means how important the feature is
+
 ### Messaging 
 
 Global Pre-condition: The user should already be invited to the family app by the senior app.
 
-Frequency: Medium
+Priority: Medium
 | ID  | Title | Pre-conditions  | Steps  | Expected result  |
 |---|---|---|---|---|
 |  TC_01 |  User sends text message | N/A |  1. the user opens the messages <br> 2. Input a text and Send the message <br> | The user should see the text message and message status on the chat <br> The app should send the request to the Senior App | 
@@ -13,21 +15,21 @@ Frequency: Medium
 
 ### Calling 
 
-Frequency: High
+Priority: High
 | ID  | Title | Pre-conditions  | Steps  | Expected result  |
 |---|---|---|---|---|
 |  TC_04 |  | User call via home page | The user allows Microphone and Video usage by the app |  1. The user calls the senior | 1. The user should have a call ongoing <br> 2. The app sends the request to the Senior App| 
 
 ### Invitation 
 
-Frequency: Low
+Priority: Low
 | ID  | Title | Pre-conditions  | Steps  | Expected result  |
 |---|---|---|---|---|
 |  TC_05 | |  N/A | 1. The user goes to the settings <br> 2. The user opens families <br> 3. The user opens families group <br> 4. The user opens an invitation to family member <br> 5. The user inputs a valid email and submits it |  1. The user should see the successful message <br> 2. The app sends the request to the email services with the invitation to be processed |
 
 ### Checkin
 
-Frequency: High
+Priority: High
 
 Checkin Data
 

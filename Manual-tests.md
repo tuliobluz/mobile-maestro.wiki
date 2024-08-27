@@ -1,3 +1,18 @@
+# Test plan
+
+
+Scope: The components and service should be tested to achieve a good user experience,
+such as reliability, and integrity, and avoid as many as possible in production issues. Assuming
+that the Tech Team decided to use the pyramid of test and shift-left concept to deliver faster,
+reliably, and quality, the test plan will describe how we can reach it.
+
+
+## Device to test:
+Medium Tablet - Android API 35
+Apple iPad 10.2 - iPadOS is 17.6.1
+
+Any issues that are not related to those devices should be addressed to our issues board and the team has to decide if we will work on it.
+
 ## Test cases
 
 **The priority:** How important the feature is

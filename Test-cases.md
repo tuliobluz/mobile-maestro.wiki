@@ -20,7 +20,7 @@
 **Priority: High**
 | ID  | Title | Pre-conditions  | Steps  | Expected result  | Covered by |
 |---|---|---|---|---|---|
-|  TC_04 |  | User call via home page | The user allows Microphone and Video usage by the app |  1. The user calls the senior | 1. The user should have a call ongoing <br> 2. The app sends the request to the Senior App | UI Automation | 
+|  TC_04 | User call via home page | The user allows Microphone and Video usage by the app |  1. The user calls the senior | 1. The user should have a call ongoing <br> 2. The app sends the request to the Senior App | UI Automation | 
 
 ### Invitation 
 

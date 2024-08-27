@@ -3,6 +3,7 @@
 Scope: The app should be tested to achieve a good user experience, such as reliability, and integrity, to avoid as much as possible production issues. Assuming that the Tech Team decided to use the pyramid of test and shift-left concept to deliver faster, reliably, and quality, the test plan will describe how we can reach it.
 
 ## Device to test
+(I am pretending that those are the most used devices by the users of the app)
 
 - Medium Tablet - Android API 35
 - Apple iPad 10.2 - iPadOS is 17.6.1

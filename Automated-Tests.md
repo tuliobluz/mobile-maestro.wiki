@@ -4,7 +4,7 @@ As End-to-end tests are slower and more expensive, we should focus on the main f
 Tool: [Maestro Mobile](https://maestro.mobile.dev/) Maestro is the simplest and most effective mobile UI testing framework.
 
 ## Device to test
-The end-to-end UI will be running following the below configuration according to the business team those are the most used configuration:
+The end-to-end UI will be running following the below configuration according to the business team those are the most used configurations:
 (I am pretending that those are the most used devices by the users of the app and it was decided by the business team)
 
 - Medium Tablet - Android API 35
@@ -12,11 +12,11 @@ The end-to-end UI will be running following the below configuration according to
 
 ## Set up
 
-- You can find all the instructions to how to set up on `[Installing maestro](https://maestro.mobile.dev/getting-started/installing-maestro)`
+- You can find all the instructions to how to set up on [Installing maestro](https://maestro.mobile.dev/getting-started/installing-maestro)
 
 ## Our framework structure
 
-- We will structured the framework according to [Maestro Best Practices Structuring](https://blog.mobile.dev/maestro-best-practices-structuring-your-test-suite-54ec390c5c82) 
+- We will structure the framework according to [Maestro Best Practices Structuring](https://blog.mobile.dev/maestro-best-practices-structuring-your-test-suite-54ec390c5c82) 
 
 ## What we will test
 

@@ -12,11 +12,15 @@ The end-to-end UI will be running following the below configuration according to
 
 ## Set up
 
-- You can find all the instructions to how to set up on [Installing maestro](https://maestro.mobile.dev/getting-started/installing-maestro)
+- You can find all the instructions on how to set up on [Installing maestro](https://maestro.mobile.dev/getting-started/installing-maestro)
 
 ## Our framework structure
 
 - We will structure the framework according to [Maestro Best Practices Structuring](https://blog.mobile.dev/maestro-best-practices-structuring-your-test-suite-54ec390c5c82) 
 
-## What we will test
+## What will it be covered by Automated tests
+
+
+
+
 

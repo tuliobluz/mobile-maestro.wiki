@@ -18,7 +18,7 @@ Scope: The app should be tested to achieve a good user experience, such as relia
 
 Some test cases are covered by the UI or API Automation test, according to our confidence in our frameworks we should decide to perform the manual regression test. In case, we have a big refactor or an important version update we should perform the manual regression test for all scenarios.
 
-In case, our confidence is low we should work on refactoring and improving the frameworks.
+In case, our confidence in our frameworks is low we should work on refactoring and improving them.
 
 ### Issue Board
 

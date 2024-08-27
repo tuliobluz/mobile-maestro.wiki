@@ -20,6 +20,8 @@ Some test cases are covered by the UI or API Automation test, according to our c
 
 In case, our confidence in our frameworks is low we should work on refactoring and improving them.
 
+Confidence should be measured by issues found in Productions that were not caught by any automation and the number of flaky tests.
+
 ### Issue Board
 
 Any issue or bug found should be reported to our [Issue Board](https://github.com/tuliobluz/mobile-maestro/issues).

@@ -37,6 +37,4 @@ Tool: [Postman](https://www.postman.com/api-platform/api-test-automation/) Postm
 
 # Test cases covered by Automated test
 
-You can find all the test cases on the page [Test cases](https://github.com/tuliobluz/mobile-maestro/wiki/Test-cases), there you will be able to see which scenarios are covered by UI Automation or API Automation
-
-
+You can find all the test cases on the page [Test cases](https://github.com/tuliobluz/mobile-maestro/wiki/Test-cases), there you will be able to see which scenarios are covered by UI Automation or API Automation.

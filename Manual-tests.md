@@ -48,7 +48,7 @@ All issues found should be addressed to our [Issues board](https://github.com/tu
 
 ### Checkin
 
-Priority: High
+**Priority: High**
 
 Checkin Data
 

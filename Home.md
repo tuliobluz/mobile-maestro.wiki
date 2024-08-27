@@ -20,6 +20,11 @@ Some test cases are covered by the UI or API Automation test, according to our c
 
 In case, our confidence is low we should work on refactoring and improving the frameworks.
 
+### Issue Board
+
+Any issue or bug found should be reported to our [Issue Board](https://github.com/tuliobluz/mobile-maestro/issues)
+There is a bug template that should be followed then it would be easy to reproduce the issue.
+
 **Notes:**
 * According to the shift-left concept we need the QA Team involved in the early
 process of new functionalities;

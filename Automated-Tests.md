@@ -22,12 +22,18 @@ The end-to-end UI will be running following the below configuration according to
 
 * The developer/qa will be able to set up at local computer to run and be able to debug any issue.
 * Ideally when all the CI set up is done the UI Automation should run for every branch version environment.
-* * You can follow up on how to set up the [Maestro on CI](https://cloud.mobile.dev/getting-started/integrate-into-ci)
+  * You can follow up on how to set up the [Maestro on CI](https://cloud.mobile.dev/getting-started/integrate-into-ci)
 
 # API Automation
-As End-to-end tests are slower and more expensive, we should focus on the main functionalities of the app. In case it is not possible we need to find a way to be tested in previous layers(Unit test and Integration test).
+Automated testing that focuses on the performance and functionality of APIs
 
-Tool: [Maestro Mobile](https://maestro.mobile.dev/) Maestro is the simplest and most effective mobile UI testing framework.
+Tool: [Postman](https://www.postman.com/api-platform/api-test-automation/) Postman is an [API platform](https://www.postman.com/api-platform/) for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.
+
+## When and where API automation runs
+
+* The developer/qa will be able to set up at local computer to run and be able to debug any issue.
+* Ideally when all the CI set up is done the API Automation should run for every branch version environment.
+  * You can follow up on how to set up the [Postman on CI](https://learning.postman.com/docs/integrations/ci-integrations/)
 
 # Test cases covered by Automated test
 

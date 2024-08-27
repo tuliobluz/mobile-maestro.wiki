@@ -8,19 +8,19 @@ Features: messaging, calling, invitation, and check-in.
 
 Scope: The app should be tested to achieve a good user experience, such as reliability, and integrity, to avoid as much as possible production issues. Assuming that the Tech Team decided to use the pyramid of test and shift-left concept to deliver faster, reliably, and quality, the test plan will describe how we can reach it.
 
-Type of testing:
+## Type of testing:
 
 * [Manual Tests](https://github.com/tuliobluz/mobile-maestro/wiki/Manual-tests) The stakeholders use the app, simulating end-user behavior to identify defects or issues. The key objective is to ensure that all features function as intended and that the software meets the specified requirements. With Manual testing, we want to detect usability issues, ensure a good user experience, and validate scenarios that are difficult to automate.
 * [Automated Test](https://github.com/tuliobluz/mobile-maestro/wiki/Automated-Tests) is the implementation of an automation tool to execute test cases.
 * **Manual Regression test** is performed to find out whether the updates or changes had caused new defects in the existing functions.
 
-Test cases:
+## Test cases:
 
-There are tests cases that are covered by the UI or API Automation test, according to our confidence in our frameworks we should decide to perform the manual regression test. In case, we have a big refactor or an important version update we should perform the manual regression test for all scenarios.
+Some test cases are covered by the UI or API Automation test, according to our confidence in our frameworks we should decide to perform the manual regression test. In case, we have a big refactor or an important version update we should perform the manual regression test for all scenarios.
 
-In case our confidence is low we should work on refactoring and improvements of the frameworks.
+In case, our confidence is low we should work on refactoring and improving the frameworks.
 
-Notes:
+**Notes:**
 * According to the shift-left concept we need the QA Team involved in the early
 process of new functionalities;
 * Developers have to follow the good practice of development;

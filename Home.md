@@ -10,8 +10,15 @@ Scope: The app should be tested to achieve a good user experience, such as relia
 
 Type of testing:
 
-* [Manual Tests](https://github.com/tuliobluz/mobile-maestro/wiki/Manual-tests)
-* [Automated Test](https://github.com/tuliobluz/mobile-maestro/wiki/Automated-Tests)
+* [Manual Tests](https://github.com/tuliobluz/mobile-maestro/wiki/Manual-tests) The stakeholders use the app, simulating end-user behavior to identify defects or issues. The key objective is to ensure that all features function as intended and that the software meets the specified requirements. With Manual testing, we want to detect usability issues, ensure a good user experience, and validate scenarios that are difficult to automate.
+* [Automated Test](https://github.com/tuliobluz/mobile-maestro/wiki/Automated-Tests) is the implementation of an automation tool to execute test cases.
+* **Manual Regression test** is performed to find out whether the updates or changes had caused new defects in the existing functions.
+
+Test cases:
+
+There are tests cases that are covered by the UI or API Automation test, according to our confidence in our frameworks we should decide to perform the manual regression test. In case, we have a big refactor or an important version update we should perform the manual regression test for all scenarios.
+
+In case our confidence is low we should work on refactoring and improvements of the frameworks.
 
 Notes:
 * According to the shift-left concept we need the QA Team involved in the early

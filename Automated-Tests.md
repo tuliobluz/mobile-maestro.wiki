@@ -18,7 +18,9 @@ The end-to-end UI will be running following the below configuration according to
 
 - We will structure the framework according to [Maestro Best Practices Structuring](https://blog.mobile.dev/maestro-best-practices-structuring-your-test-suite-54ec390c5c82) 
 
-## What will it be covered by Automated tests
+## Test cases covered by Automated test
+
+You can find all the test cases on the page [Test cases](https://github.com/tuliobluz/mobile-maestro/wiki/Test-cases), there you will be able to see which scenarios are covered by UI Automation or API Automation
 
 
 

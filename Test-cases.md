@@ -8,7 +8,7 @@
 
 **Priority: Medium**
 | ID  | Title | Pre-conditions  | Steps  | Expected result  | Covered by |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |  TC_01 |  User sends text message | N/A |  1. the user opens the messages <br> 2. Input a text and Send the message <br> | The user should see the text message and message status on the chat <br> The app should send the request to the Senior App | 
 |  TC_02 |  User sends audio message | the user allows Microphone usage by the app |  1. the user opens the messages  <br> 2. Input audio and Send the audio <br> | The user should see the audio message and message status on the chat <br> The app should send the request to the Senior App <br> The user should be able to reproduce the audio message <br> The app should send the call to the Senior App | 
 |  TC_03 |  User call via message page | The user allows Microphone and Video usage by the app |  1. The user opens the messages  <br> 2. The user calls the senior <br> | The user should have a call ongoing <br> The app sends the request to the Senior App| 

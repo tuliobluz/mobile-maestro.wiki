@@ -1,6 +1,6 @@
 ## Test cases
 
-The priority: Means how important the feature is
+**The priority:** How important the feature is
 
 ### Messaging 
 
@@ -33,7 +33,7 @@ Priority: High
 
 Checkin Data
 
-No
+**No as answer from the senior app**
 | ID| Type | Scenario | Following up |
 |---|---|---|---|
 | TC_06_01| How are you? | Sends a call to the senior app | 1. Complete check-in <br> 2. Complete & Start call <br> 3. Complete & Send Message |
@@ -43,7 +43,7 @@ No
 | TC_06_05 | Have you taken your medication? | Sends a call to the senior app | 1. Complete check-in <br> 2. Complete & Start call <br> 3. Complete & Send Message |
 | TC_06_06 | Don't forget your appointment today! | Sends a call to the senior app | 1. Complete check-in <br> 2. Complete & Start call <br> 3. Complete & Send Message |
 
-Different answer that No
+**Different answer that No**
 | ID| Type | Scenario | Following up |
 |---|---|---|---|
 | TC_06_07| How are you? | Sends a call to the senior app | 1. Complete check-in <br> 2. Complete & Start call <br> 3. Complete & Send Message |

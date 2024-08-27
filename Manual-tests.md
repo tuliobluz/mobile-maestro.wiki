@@ -7,7 +7,7 @@ Scope: The app should be tested to achieve a good user experience, such as relia
 - Medium Tablet - Android API 35
 - Apple iPad 10.2 - iPadOS is 17.6.1
 
-Any issues that are not related to those devices should be addressed to our issues board and the team has to decide if we will work on it.
+Any issues that are not related to those devices should be addressed to our [Issues board](https://github.com/tuliobluz/mobile-maestro/issues) and the team has to decide if we will work on it.
 
 ## Manual testing
 
@@ -15,17 +15,17 @@ The stakeholders use the app, simulating end-user behavior to identify defects o
 
 The test cases below should be executed before any release to make sure all functionalities are working as expected.
 
-All issues found should be addressed to our [Issues board](https://github.com/tuliobluz/mobile-maestro/issues)
+All issues found should be addressed to our [Issues board](https://github.com/tuliobluz/mobile-maestro/issues) the stakeholder should take into consideration how the end user should be affected by the issue, and the priority of the feature.
 
 ## Test cases
 
 **The priority:** How important the feature is
 
+**Global Pre-condition:** The user should already be invited to the family app by the senior app.
+
 ### Messaging 
 
-Global Pre-condition: The user should already be invited to the family app by the senior app.
-
-Priority: Medium
+**Priority: Medium**
 | ID  | Title | Pre-conditions  | Steps  | Expected result  |
 |---|---|---|---|---|
 |  TC_01 |  User sends text message | N/A |  1. the user opens the messages <br> 2. Input a text and Send the message <br> | The user should see the text message and message status on the chat <br> The app should send the request to the Senior App | 
@@ -34,14 +34,14 @@ Priority: Medium
 
 ### Calling 
 
-Priority: High
+**Priority: High**
 | ID  | Title | Pre-conditions  | Steps  | Expected result  |
 |---|---|---|---|---|
 |  TC_04 |  | User call via home page | The user allows Microphone and Video usage by the app |  1. The user calls the senior | 1. The user should have a call ongoing <br> 2. The app sends the request to the Senior App| 
 
 ### Invitation 
 
-Priority: Low
+**Priority: Low**
 | ID  | Title | Pre-conditions  | Steps  | Expected result  |
 |---|---|---|---|---|
 |  TC_05 | |  N/A | 1. The user goes to the settings <br> 2. The user opens families <br> 3. The user opens families group <br> 4. The user opens an invitation to family member <br> 5. The user inputs a valid email and submits it |  1. The user should see the successful message <br> 2. The app sends the request to the email services with the invitation to be processed |

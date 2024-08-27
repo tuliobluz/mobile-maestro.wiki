@@ -23,7 +23,7 @@ In case, our confidence is low we should work on refactoring and improving the f
 ### Issue Board
 
 Any issue or bug found should be reported to our [Issue Board](https://github.com/tuliobluz/mobile-maestro/issues)
-There is a bug template that should be followed then it would be easy to reproduce the issue.
+When you open a new issue the bug template is already set up, making easy to report any issue or bug.
 
 **Notes:**
 * According to the shift-left concept we need the QA Team involved in the early

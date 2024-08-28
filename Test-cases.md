@@ -1,6 +1,6 @@
 ## Test cases
 
-**The priority:** How important the feature is
+**The priority:** determines the importance of the feature.
 
 **Covered by:** UI Automation, API Automation
 

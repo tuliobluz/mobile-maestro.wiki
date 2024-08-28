@@ -24,10 +24,10 @@
 
 ### Invitation 
 
-**Priority: Low**
+**Priority: Medium**
 | ID  | Title | Pre-conditions  | Steps  | Expected result  | Covered by |
 |---|---|---|---|---|---|
-|  TC_05 | The user invite a new family member| N/A | 1. The user goes to the settings <br> 2. The user opens families <br> 3. The user opens families group <br> 4. The user opens an invitation to family member <br> 5. The user inputs a valid email and submits it |  1. The user should see the successful message <br> 2. The app sends the request to the email services with the invitation to be processed | UI Automation |
+|  TC_05 | The user invite a new family member| N/A | 1. The user goes to the settings <br> 2. The user opens families <br> 3. The user opens families group <br> 4. The user opens an invitation to family member <br> 5. The user inputs a valid email and submits it |  1. The user should see the successful message <br> 2. The app sends the request to the email services with the invitation to be processed <br> 3. The user should see the new member on the list| UI Automation |
 
 ### Checkin
 

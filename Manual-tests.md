@@ -9,8 +9,8 @@ All issues found should be addressed to our [Issues board](https://github.com/tu
 ## Device to test
 (I am pretending that those are the most used devices by the users of the app)
 
-- Medium Tablet - Android API 35
-- Apple iPad 10.2 - iPadOS is 17.6.1
+- Pixel 7a - Android API 35
+- Apple iPhone 15 - iOS 15.0.1
 
 Any issues that are not related to those devices should be addressed to our [Issues board](https://github.com/tuliobluz/mobile-maestro/issues) and the team has to decide if we will work on it.
 

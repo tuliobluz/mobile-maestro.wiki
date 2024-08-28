@@ -3,12 +3,19 @@ As UI Automation is slower and more expensive, we should focus on the main funct
 
 Tool: [Maestro Mobile](https://maestro.mobile.dev/) Maestro is the simplest and most effective mobile UI testing framework.
 
+## Why Maestro?
+
+- Built-in tolerance to flakiness. UI elements will not always be where you expect them, screen tap will not always go through, etc. Maestro embraces the instability of mobile applications and devices and tries to counter it.
+- Built-in tolerance to delays. No need to pepper your tests with sleep() calls. Maestro knows that it might take time to load the content (i.e. over the network) and automatically waits for it (but no longer than required).
+- Blazingly fast iteration. Tests are interpreted, no need to compile anything. Maestro is able to continuously monitor your test files and rerun them as they change.
+- Declarative yet powerful syntax. Define your tests in a yaml file.
+- Simple setup. Maestro is a single binary that works anywhere.
+
 ## Device to test
 The end-to-end UI will be running following the below configuration according to the business team those are the most used configurations:
-(I am pretending that those are the most used devices by the users of the app and it was decided by the business team)
+(I am pretending that this is the most used device by the users of the app and it was decided by the business team)
 
-- Medium Tablet - Android API 35
-- Apple iPad 10.2 - iPadOS is 17.6.1
+- Pixel 7a - Android API 35
 
 ## Set up
 
@@ -32,7 +39,7 @@ Tool: [Postman](https://www.postman.com/api-platform/api-test-automation/) Postm
 ## When and where API automation runs
 
 * The developer/qa will be able to set up at local computer to run and be able to debug any issue.
-* Ideally when all the CI set up is done the API Automation should run for every branch version environment.
+* Ideally when all the CI setup is done the API Automation should run for every branch version environment.
   * You can follow up on how to set up the [Postman on CI](https://learning.postman.com/docs/integrations/ci-integrations/)
 
 # Test cases covered by Automated test

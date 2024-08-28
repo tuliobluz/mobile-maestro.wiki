@@ -1,6 +1,6 @@
 # Family app test plan
 
-App: The tablet assistant for the professional care of seniors
+App: This app makes it easier and more heartfelt to maintain the connection between seniors and their families. It allows you to check in with your seniors anytime and anywhere and find out how they are doing. Simple video calls and chats make family members feel closer to each other, even when they are physically apart. Photos and messages can be easily sent to the senior's family tablet, making it easy for grandchildren who live far away to stay in regular contact with their grandparents and share their daily experiences with them.
 
 Features: messaging, calling, invitation, and check-in.
 
